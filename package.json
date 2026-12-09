@@ -11,7 +11,7 @@
   "license": "GPL-3.0",
   "dependencies": {
     "serialport": "^9.2.8",
-    "ws": "^7.5.11"
+    "ws": "^7.5.14"
   },
   "repository": {
     "type": "git",
